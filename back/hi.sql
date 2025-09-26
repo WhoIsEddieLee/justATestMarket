@@ -1,0 +1,1 @@
+INSERT INTO items (images) VALUES (ARRAY [{"o": "0"},{"b": "H"}])

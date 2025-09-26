@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap');
+
+* {
+  font-family: 'Raleway', sans-serif !important;
+  font-weight: 500 !important;
+  @include indents(0);
+  user-select: none;
+}
+
+a {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  border-radius: 4px;
+  padding-right: 20px;
+}
+
+::-webkit-scrollbar-thumb {
+  height: 5px;
+  border-radius: 4px;
+}

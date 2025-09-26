@@ -1,0 +1,11 @@
+.my-ads-container {
+  .skeleton {
+    @include size(100%, 180px);
+    @include standard-margin-bottom();
+    border-radius: 4px;
+  }
+  nav {
+    @include flex-center();
+    @include indents(16px 0 0, 0 !important);
+  }
+}
